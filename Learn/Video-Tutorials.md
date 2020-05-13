@@ -10,6 +10,10 @@ Getting Started with Olive - Video Editing Tutorial for Beginners</a> (18:25)<p>
 <img src="https://img.youtube.com/vi/wvVIpzHot5I/mqdefault.jpg"><br>
 Keyframe Video Animations and Effects - Olive Tutorial</a> (6:30)<p>
 
+<p><a href="https://www.youtube.com/watch?v=R196PezaG_E" target="_blank">
+<img src="https://img.youtube.com/vi/R196PezaG_E/mqdefault.jpg"><br>
+The basics of Olive Video Editor</a> (8:36)<p>
+
 ***
 
 "Olive Video Editor in 10 Steps and Few Minutes" (_Luca CyberJabba_)<br>
