@@ -34,6 +34,7 @@ _unofficial:_
 # For Contributors
 
 * Testing and reporting issues:
+  * [Olive 0.2 Pre-Alpha User Guide](Olive-0.2.x-Quickstart)
   * [How to obtain debug logs on crash](Debug-Logs-on-crash)
 * Localization:
   * [Creating Translations](Translations)
