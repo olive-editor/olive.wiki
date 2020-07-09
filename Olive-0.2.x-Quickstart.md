@@ -24,7 +24,7 @@ In the default configuration, the Node Editor should be enabled.
 
 After you have selected a clip in the timeline, ***add*** a node by right-clicking on the Node Editor canvas, then hover over "Add".
 
-Let's add a Transform effect by adding two nodes:  "Orthographic Matrix" (under Generator) and "Math" (under, uh... Math).
+Let's add a Transform effect by adding two nodes:  "Orthographic Matrix" (under Generator) and "Math" (under the Math submenu).
 
 | ![Fig 2b. Add Math Node](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/2b%2520-%2520Add%2520Math%2520Node.gif) |
 | ------------- |
