@@ -1,6 +1,6 @@
 <!--NOTE: The guide is ported from here: https://gist.github.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79 so all images come from there as well.-->
 
-This guide is a short introduction to users who want to try out Olive 0.2.x. **Please note that as development continues, changes are made all the time so this guide might get outdated quickly.**
+This guide is a short introduction for users who want to try out Olive 0.2.x. **Please note that as development continues, changes are made all the time so this guide might get outdated quickly.**
 
 ## Sequencer Presets
 
