@@ -2,6 +2,10 @@
 
 This guide is a short introduction for users who want to try out Olive 0.2.x. **Please note that as development continues, changes are made all the time so this guide might get outdated quickly.**
 
+## File Format
+
+Olive has been redesigned from the ground up, and so too its' file format. Olive 0.1.x files won't be compatible with 0.2.x due to its different design. The file format for 0.2.x will still be XML-based files, but they will reflect the new features that is described below.
+
 ## Sequencer Presets
 
 | ![Fig 1a. Sequencer Window](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/1a%2520-%2520Sequencer%2520Window.png) |
