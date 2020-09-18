@@ -13,9 +13,9 @@
 
 **For Contributors**
 
-* [Obtain logs on crash](Debug-Logs-on-crash)
-* [Creating Translations](Translations)
-* [Compiling Olive 0.2](https://www.olivevideoeditor.org/compile.php)
+* [Debugging Olive](Debug-Crashes-With-GDB)
+* [Translating Olive](Translations)
+* [Compiling Olive](https://www.olivevideoeditor.org/compile.php)
 * [Downgrade GCC 8.3 on Windows](Compile-Windows-Downgrade-GCC)
 * [Olive Project File Format (.ove)](Reference-Project-File-Format)
 * [Shader Syntax](Reference-Shader-Syntax)
