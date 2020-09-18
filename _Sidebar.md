@@ -13,7 +13,7 @@
 
 **For Contributors**
 
-* [Debugging Olive](Debug-Crashes-With-GDB)
+* [Debugging Olive](Debugging-Olive)
 * [Translating Olive](Translations)
 * [Compiling Olive](https://www.olivevideoeditor.org/compile.php)
 * [Downgrade GCC 8.3 on Windows](Compile-Windows-Downgrade-GCC)
