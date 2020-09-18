@@ -1,9 +1,3 @@
-Right now, Olive does not have a modular way of adding custom shader effects without compiling.
-
----
-
-# Nodes
-
 ## Video Nodes
 
 Olive's effects are primarily written in the _GLSL 1.50_ Shader language and come in nodes.
