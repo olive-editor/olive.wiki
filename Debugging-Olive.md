@@ -29,8 +29,8 @@ For help, type "help".
 Type "apropos word" to search for commands related to "word".
 (gdb)
 ```
-4. See the last line `(gdb)`? Type `exec-file ~/OlivePath` and press enter
-    - Example: `exec-file ~/Downloads/Olive-27a4dbc8-x86_64.AppImage`
+4. See the last line `(gdb)`? Type `exec-file ~/OlivePath` next to it and press enter
+    - It should look like `(gdb) exec-file ~/Downloads/Olive-27a4dbc8-x86_64.AppImage`
     - **NOTE:** Leave your command line application open until you are done with debugging.
 
 5. Crash Olive, go back to the command line with `(gdb)` and type `bt`.
