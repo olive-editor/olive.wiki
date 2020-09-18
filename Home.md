@@ -18,9 +18,10 @@ _Other languages:_
   (Índice del Manual de Usuario en Español)
 
 # For Contributors
-  * [Compile Olive](https://www.olivevideoeditor.org/compile.php)
-  * [Debug Olive](Debugging-Olive)
-  * [Translate Olive](Translations)
+
+* [Compile Olive](https://www.olivevideoeditor.org/compile.php)
+* [Debug Olive](Debugging-Olive)
+* [Translate Olive](Translations)
 
 * Reference:
   * [Olive Project File Format (.ove)](Reference-Project-File-Format)
