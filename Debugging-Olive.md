@@ -29,7 +29,7 @@ For help, type "help".
 Type "apropos word" to search for commands related to "word".
 (gdb)
 ```
-4. See the last line `(gdb)`? Type `exec-file ~/OlivePath` and press ***ENTER***
+4. See the last line `(gdb)`? Type `exec-file ~/OlivePath` and press enter
     - Example: `exec-file ~/Downloads/Olive-27a4dbc8-x86_64.AppImage`
     - **NOTE:** Leave your command line application open until you are done with debugging.
 
@@ -40,7 +40,7 @@ Type "apropos word" to search for commands related to "word".
 
 ---
 
-**NOTE:** Back-traces usually look like this
+**NOTE:** Back-traces look like this
 ```
 (gdb) bt
 #0  0x00000000005886ff in olive::Timecode::timestamp_to_timecode (
