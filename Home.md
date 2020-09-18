@@ -39,7 +39,7 @@ _unofficial:_
 * Localization:
   * [Creating Translations](Translations)
 * Compilation and contributing code:
-  * There are no up-to-date instructions on how to compile Olive at the moment
+  * [Compiling Olive 0.2](https://www.olivevideoeditor.org/compile.php)
   * [Code Documentation (Doxygen)](https://olivevideoeditor.org/doxygen/)
   * [How to downgrade GCC 8.3 on Windows](Compile-Windows-Downgrade-GCC)
 * Reference:
