@@ -54,3 +54,9 @@ Type "apropos word" to search for commands related to "word".
 #2  0x00000000006c076b in olive::SliderBase::UpdateLabel (this=0x174c7e0, v=...)
     at /home/travis/build/olive-editor/olive/app/widget/slider/sliderbase.cpp:224
 ```
+
+**What's in the Backtrace?**
+
+Each number is an event of a function that took place within Olive's code.
+
+For example: event #2 means that line 224 in `sliderbase.cpp` was used at that moment
