@@ -1,4 +1,4 @@
-**Steps to Back-tracing a crash with GDB**
+**Back-tracing Olive with GDB**
 ---
 1. Install GDB
     * Ubuntu/LinuxMint: `sudo apt install gdb`
