@@ -1,6 +1,4 @@
-Before reading, keep in mind that Olive is still in rapid development, therefore this page may not be accurate by the time you read this.
-
-Also, this page itself still has a lot of things to be written, so watch this space.
+**This page currently pertains to 0.1.x and might be updated soon**
 
 # About the OVE project file format
 
