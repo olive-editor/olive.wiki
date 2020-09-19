@@ -3,6 +3,7 @@
 **For Users**
 
 * [**Frequently Asked Questions**](FAQ)
+* [Quickstart](Olive-0.2.x-Quickstart)
 * [Menus](Menus)
 * [Preferences](Preferences)
 * [Nodes](Nodes)
