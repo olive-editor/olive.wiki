@@ -6,6 +6,7 @@ system. The wiki will contain new info once it is finalized, so stay tuned!
 # For Users
 
 * [Frequently Asked Questions](FAQ)
+* [Quickstart](Olive-0.2.x-Quickstart)
 * [Glossary](Glossary)
 * [Menus](Menus)
 * [Nodes](Nodes)
