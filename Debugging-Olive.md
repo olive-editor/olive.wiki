@@ -55,3 +55,16 @@
 Each number is an event of a function that took place within Olive's code.
 
 For example: event #2 means that line 224 in `sliderbase.cpp` was used at that moment
+
+---
+
+If you are building olive from git, the application will by default not have debug symbols.
+
+```
+mkdir Debug
+cd Debug
+cmake -DCMAKE_BUILD_TYPE=Debug ..
+make
+cd app
+gdb --args olive-editor
+```
