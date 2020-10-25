@@ -88,23 +88,21 @@ You can also set the cache path on a per-project basis using File -> Project Pro
 
 ## Color Management
 
-| ![Fig 5a. Without color management](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/5a%2520-%2520Star%2520Raw.png) | ![Fig 5b. Color managed star image](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/5b%2520-%2520Star%2520Managed.png) |
+| ![Fig 5a. Without color management](https://user-images.githubusercontent.com/34096995/97097535-845d2f80-16c5-11eb-868e-d1022efe7b7b.png) | ![Fig 5b. Color managed gradient](https://user-images.githubusercontent.com/34096995/97097550-a3f45800-16c5-11eb-8589-b16195807400.png) |
 | ------------- | ------------- |
-| **Fig 5a. Without color management** | **Fig 5b. Color managed star image** |
+| **Fig 5a. Without color management** | **Fig 5b. Color managed gradient** |
 
-Olive 0.2 introduces a proper color management system using OpenColorIO.
+Olive 0.2 features end-to-end color management utilizing OpenColorIO.
 
-While this may not be of much use for the common user, the importance of color management can be simplified as such:
+While the concepts of color management can seem complicated for the uninitiated, it's an extremely valuable system to understand that affects all compositing done in Olive 0.2. Here's a simplified explanation of what makes color management so important:
 
-- Given a camera image, the values captured by its sensor can't be displayed properly as-is on a standard screen, so it must be encoded.
+- Digital storage inherently has various hard limitations. As an example, digital images are frequently limited to 8-bits (a range of 0 to 255) per color channel (red/green/blue). That means for each color channel, there can only be 256 gradations between no light and full blast. Light in the real world, however, is "analog" - it theoretically has infinite gradations and no upper limit whatsoever. This becomes challenging when trying to digitize light information into an inherently limited format, often resulting in a side effect known as "[color banding](https://en.wikipedia.org/wiki/Colour_banding)".
 
-- If manipulation/processing is simply done to the encoded image, any kind of math applied (effects, blending, etc.) will be incorrect.
-  
-  - A blur effect won't look smooth. If you blur an image of a red star over a cyan background this way, you would see dark fringes around the edges. (Fig. 5a)
-  
-  - Color blending won't look right. It'd go from red -> gray -> blue instead of shifting the hue.
+- To take the most advantage of the limited storage space, digital images are almost always stored **non-linearly**, that is each gradation doesn't necessarily represent the same amount of physical light. This is usually done to take advantage of limitations in human eyesight; humans tend to be much more aware of changes in lighter colors than darker ones. Often our eyes will perceive various darker colors as simply "black" or "dark grey", regardless of how different they might actually be. By using a non-linear encoding, we can dedicate a lot more of our limited storage space to lighter colors where banding would be much more noticeable, and while this obviously increases banding in darker colors, since we're less likely to notice changes in darker colors anyway, the result is overall less perceptible banding.
 
-- If the image is decoded before processing, then re-encoded afterwards, the math would work on the true values and therefore would be correct (and look nicer as well!) (Fig. 5b)
+- Non-linear encoding is fine for storing and displaying images, but when it comes to compositing them, it starts to cause a lot of problems. Since the values stored in the images are no longer accurate to how light actually works, the resulting images from trying to blend them together will seem "off" (Fig. 5a).
+
+- Olive 0.2 is designed to composite all images linearly so that they're always accurate and behave how light would in the real world (Fig 5b). Through OpenColorIO, Olive supports various camera log encodings, digital image encodings, and also allows you to match your monitor's encoding while previewing and export to the delivery encoding of your choice.
 
 | ![Fig 5c. Project Color Settings](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/5c%2520-%2520Project%2520Color%2520Settings.png) |
 | ------------- |
