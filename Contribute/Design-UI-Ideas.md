@@ -34,7 +34,7 @@ Pros:
 Cons:
 
 - ill-defined for the case where the blending functions are not the opposite of each other
-- vertical axis does not represent opacity consistently. At the end of a clip, opacity decreases from top to bottom, but at the beginning of a clip decreases from bottom to top.
+- vertical axis does not represent opacity consistently. At the end of a clip, opacity decreases from top to bottom, but at the beginning of a clip increases from top to bottom. However there is a possible counter-argument that the *height* does represent opacity consistently, and the only inconsistency is in where the range starts and ends on the vertical axis. 
 
 ## Graph Viewer
 
