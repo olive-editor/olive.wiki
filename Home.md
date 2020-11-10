@@ -23,18 +23,16 @@ _Other languages:_
 * [Compile Olive](https://www.olivevideoeditor.org/compile.php)
 * [Debug Olive](Debugging-Olive)
 * [Translate Olive](Translations)
-
 * Reference:
   * [Olive Project File Format (.ove)](Reference-Project-File-Format)
   * [Shader Syntax](Reference-Shader-Syntax)
 
 ## Community
 
+Please note that these are all unofficial community platforms!
+
 * [Discord](https://discordapp.com/invite/4Ae9KZn)
 * [Subreddit](https://www.reddit.com/r/olive/)
-
-_unofficial:_
-
 * Facebook
   ([page](https://www.facebook.com/olivevideoeditor/),
   [group](https://www.facebook.com/groups/olivevideoeditor/))
