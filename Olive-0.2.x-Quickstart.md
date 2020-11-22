@@ -28,11 +28,17 @@ When you save a preset, it currently only saves it to the "My Presets" folder.
 
 This is another way of compositing/applying effects to a clip. Rather than the Adobe-style effect stack, effects are built modularly. It gives the user more flexibility in the kinds of effects they are able to create, and reduces the need for individual plugins.
 
-In the default configuration, the Node Editor should be enabled.
+In the default configuration, the Node Editor should be enabled. Selecting a clip in the timeline will show you what particular nodes are associated with it.
 
-After you have selected a clip in the timeline, ***add*** a node by right-clicking on the Node Editor canvas, then hover over "Add".
+While the Transform effect is now present (and should be added by default) as of 54cd244, let's emulate it anyway, for the sake of knowing how it all works.
 
-Let's add a Transform effect by adding two nodes:  "Orthographic Matrix" (under Generator) and "Math" (under the Math submenu).
+Remove the Transform effect by selecting it and pressing Delete. You'll notice that your footage disappears from the viewer. To make it show up again, you need to re-link the Media node to the footage buffer. You can do this by holding **Ctrl** while the cursor is placed on the Media node, then click-dragging in the direction of the other node, which would be your footage. You can use only use the left mouse button to drag. Connect it to the Buffer field.
+
+| ![Fig 2b. Removing the Transform Node and Relinking](https://user-images.githubusercontent.com/13794376/99901810-07d16700-2cec-11eb-8021-e44c902a71e6.gif) |
+| ------------- |
+| **Fig 2b. Removing the Transform Node and Relinking** |
+
+In order to emulate the Transform effect, add two nodes:  "Orthographic Matrix" (under Generator) and "Math" (under... well, Math). You can ***add*** those by right-clicking on the Node Editor canvas, then hover over "Add".
 
 | ![Fig 2b. Add Math Node](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/2b%2520-%2520Add%2520Math%2520Node.gif) |
 | ------------- |
@@ -44,7 +50,7 @@ Place the Math node over the line that connects the Video Input with the clip. (
 | ------------- |
 | **Fig 2c. Connect Ortho** |
 
-Now ***connect*** the Ortho and Math nodes by holding **Ctrl** while the cursor is placed on the Ortho node, then click-dragging in the direction of the Math node. You can use either the left mouse button or the middle button to drag. Once the cursor is placed on the Math node, you will see two fields pop up, both named "Value". You'll want to connect to the bottom field. (Fig. 2c)
+Now ***connect*** the Ortho and Math nodes. Once the cursor is placed on the Math node, you will see two fields pop up, both named "Value". You'll want to connect to the bottom field. (Fig. 2c)
 
 | ![Fig 2d. Math Parameters](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/2d%2520-%2520Math%2520Parameters.png) |
 | ------------- |
