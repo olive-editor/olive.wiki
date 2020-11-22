@@ -50,7 +50,7 @@ Place the Math node over the line that connects the Video Input with the clip. (
 | ------------- |
 | **Fig 2d. Connect Ortho** |
 
-Now ***connect*** the Ortho and Math nodes. Once the cursor is placed on the Math node, you will see two fields pop up, both named "Value". You'll want to connect to the bottom field. (Fig. 2c)
+Now ***connect*** the Ortho and Math nodes, the same way you relinked the media node earlier. Once the cursor is placed on the Math node, you will see two fields pop up, both named "Value". You'll want to connect to the bottom field. (Fig. 2c)
 
 | ![Fig 2e. Math Parameters](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/2d%2520-%2520Math%2520Parameters.png) |
 | ------------- |
