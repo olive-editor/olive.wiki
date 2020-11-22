@@ -8,7 +8,7 @@ Olive has been redesigned from the ground up, and so too its' file format.
 
 **Olive 0.1.x files won't be compatible with 0.2.x due to its different design.**
 
-The file format for 0.2.x are still XML based files for now (although OpenTimelineIO as the main format is being considered), but they will reflect the new features that is described below.
+The file format for 0.2.x are still XML based files for now, but they will reflect the new features that is described below.
 
 ## Sequencer Presets
 
