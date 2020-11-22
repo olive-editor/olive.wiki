@@ -40,27 +40,27 @@ Remove the Transform effect by selecting it and pressing Delete. You'll notice t
 
 In order to emulate the Transform effect, add two nodes:  "Orthographic Matrix" (under Generator) and "Math" (under... well, Math). You can ***add*** those by right-clicking on the Node Editor canvas, then hover over "Add".
 
-| ![Fig 2b. Add Math Node](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/2b%2520-%2520Add%2520Math%2520Node.gif) |
+| ![Fig 2c. Add Math Node](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/2b%2520-%2520Add%2520Math%2520Node.gif) |
 | ------------- |
-| **Fig 2b. Add Math Node** |
+| **Fig 2c. Add Math Node** |
 
 Place the Math node over the line that connects the Video Input with the clip. (Fig. 2b)
 
-| ![Fig 2c. Connect Ortho](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/2c%2520-%2520Connect%2520Ortho.gif) |
+| ![Fig 2d. Connect Ortho](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/2c%2520-%2520Connect%2520Ortho.gif) |
 | ------------- |
-| **Fig 2c. Connect Ortho** |
+| **Fig 2d. Connect Ortho** |
 
 Now ***connect*** the Ortho and Math nodes. Once the cursor is placed on the Math node, you will see two fields pop up, both named "Value". You'll want to connect to the bottom field. (Fig. 2c)
 
-| ![Fig 2d. Math Parameters](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/2d%2520-%2520Math%2520Parameters.png) |
+| ![Fig 2e. Math Parameters](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/2d%2520-%2520Math%2520Parameters.png) |
 | ------------- |
-| **Fig 2d. Math Parameters** |
+| **Fig 2e. Math Parameters** |
 
 Select the Math node. Make sure the Parameter Editor panel is visible, then change the Method from "Add" to "Multiply". (Fig. 2d)
 
-| ![Fig 2e. Ortho Parameters](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/2e%2520-%2520Ortho%2520Parameters.png) |
+| ![Fig 2f. Ortho Parameters](https://gist.githubusercontent.com/ZoomTen/fc5562089af83be9d4ffe72546e32d79/raw/768ff1805805a27564183ab0fd59dfaecd5b27a1/2e%2520-%2520Ortho%2520Parameters.png) |
 | ------------- |
-| **Fig 2e. Ortho Parameters** |
+| **Fig 2f. Ortho Parameters** |
 
 Now click on the Ortho node. You should see the controls for 0.1.x's Transform effect pop up, and it functions the same way (since it affects the footage via the Math node we connected earlier) (Fig. 2e)
 
