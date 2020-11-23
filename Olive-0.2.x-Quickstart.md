@@ -30,6 +30,12 @@ This is another way of compositing/applying effects to a clip. Rather than the A
 
 In the default configuration, the Node Editor should be enabled. Selecting a clip in the timeline will show you what particular nodes are associated with it.
 
+Now, before you ask, **"Where's my layers? I want to stack up some effects!"** Don't worry, you can still do both of these things!
+
+By default, Olive composites from bottom layer to top, just as you'd expect. "Stacking up" effects, you can do simply by plopping a node on top of a node connection (which we'll get to in a bit).
+
+However, with a node-based compositing system, you can change the compositing order very easily. You may also apply a single effect configuration for multiple clips - even multiple tracks - and modify them in one go!
+
 While the Transform effect is now present (and should be added by default) as of 54cd244, let's emulate it anyway, for the sake of knowing how it all works.
 
 Remove the Transform effect by selecting it and pressing Delete. You'll notice that your footage disappears from the viewer. To make it show up again, you need to re-link the Media node to the footage buffer. You can do this by holding **Ctrl** while the cursor is placed on the Media node, then click-dragging in the direction of the other node, which would be your footage. You can use only use the left mouse button to drag. Connect it to the Buffer field.
