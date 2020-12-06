@@ -32,7 +32,7 @@ In the default configuration, the Node Editor should be enabled. Selecting a cli
 
 Now, before you ask, **"Where's my layers? I want to stack up some effects!"** Don't worry, you can still do both of these things!
 
-By default, Olive composites from bottom layer to top, just as you'd expect. "Stacking up" effects, you can do simply by plopping a node on top of a node connection (which we'll get to in a bit).
+By default, Olive composites from the bottom track to the top, just as you'd expect. "Stacking up" effects, you can do simply by plopping a node on top of a node connection (which we'll get to in a bit).
 
 However, with a node-based compositing system, you can change the compositing order very easily. You may also apply a single effect configuration for multiple clips - even multiple tracks - and modify them in one go!
 
