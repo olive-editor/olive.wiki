@@ -28,6 +28,10 @@ For the time being, the following details workarounds for this issue:
 
 ![](https://i.imgur.com/otcNhoE.png)
 
+**Q: Sometimes exports appear to be glitched, how do I fix this?**
+
+This appears to happen when the frame rates of your footage, sequence, and/or export aren't the same. Users have reported that ensuring these are all the same fixes this problem.
+
 ## 0.2.x
 **Q: How do I connect nodes?**
 
