@@ -19,6 +19,12 @@ If you'd like to translate Olive to a different language (or contribute to an ex
    A TS file is where you'll write your translation into. `lupdate` will either update an existing TS file (preserving already translated strings) or 
    create a new one if it doesn't exist.
 
+   NOTE: In the special case of updating `en_US.ts`, instruct `lupdate` to only extract strings that need plural handling with `-pluralonly`:
+
+   ```
+   lupdate . -ts app/ts/en_US.ts -pluralonly
+   ```
+
 4. Browse to `app/ts` and open the TS file you made in Qt Linguist (`linguist`). If it's a new TS file, Linguist will ask you for the source and destination language.
 
    ![Translation File Settings dialog in Qt Linguist](https://i.imgur.com/8XRSyn5.png)
