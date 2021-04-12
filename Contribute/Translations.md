@@ -10,25 +10,26 @@ If you'd like to translate Olive to a different language (or contribute to an ex
 
 3. In a command line, browse to the Olive source code and run the following command:
 
-```
-lupdate . -ts app/ts/<LOCALE>.ts
-```
+   ```
+   lupdate . -ts app/ts/<LOCALE>.ts
+   ```
 
-Replace `<LOCALE>` with the locale you're translating to (e.g. `app/ts/en_GB.ts` for British English or `app/ts/pt_BR.ts` for Brazilian Portuguese).
+   Replace `<LOCALE>` with the locale you're translating to (e.g. `app/ts/en_GB.ts` for British English or `app/ts/pt_BR.ts` for Brazilian Portuguese).
 
-A TS file is where you'll write your translation into. `lupdate` will either update an existing TS file (preserving already translated strings) or create a new one if it doesn't exist.
+   A TS file is where you'll write your translation into. `lupdate` will either update an existing TS file (preserving already translated strings) or 
+   create a new one if it doesn't exist.
 
 4. Browse to `app/ts` and open the TS file you made in Qt Linguist (`linguist`). If it's a new TS file, Linguist will ask you for the source and destination language.
 
-![](https://i.imgur.com/8XRSyn5.png)
+   ![Translation File Settings dialog in Qt Linguist](https://i.imgur.com/8XRSyn5.png)
 
-Set the source language to "English" and country/region to "United States". Then set the target language to the language/country/region you're translating to.
+5. Set the source language to "English" and country/region to "United States". Then set the target language to the language/country/region you're translating to.
 
-5. To translate, for each "context" on the left, there will be a set of "source texts" in English. Linguist will also show you the source code that that text appears in to provide better context for each line. In the box below, write your translation in.
+6. To translate, for each "context" on the left, there will be a set of "source texts" in English. Linguist will also show you the source code that that text appears in to provide better context for each line. In the box below, write your translation in.
 
-![](https://i.imgur.com/sHuMQEX.png)
+   ![Interface of Qt Linguist](https://i.imgur.com/sHuMQEX.png)
 
-When you're done typing in a translation, press Ctrl+Enter (Cmd+Enter on macOS) to mark it as finished.
+7. When you're done typing in a translation, press Ctrl+Enter (Cmd+Enter on macOS) to mark it as finished.
 
 For more information about using Qt Linguist, check the official documentation here: https://doc.qt.io/qt-5/linguist-translators.html
 
@@ -37,19 +38,20 @@ For more information about using Qt Linguist, check the official documentation h
 If you'd like to test your translation without recompiling Olive, you can do so by converting your TS to a QM file and providing that to Olive as a command line argument.
 
 1. To convert your TS file to a QM file, run `lrelease`, another tool that comes with Qt Linguist:
-```
-lrelease app/ts/en_GB.ts
-```
 
-This will create a new file alongside your TS file called `app/ts/en_GB.qm`. This is an optimized/compiled version of your TS file that is suitable for running in Olive.
+   ```
+   lrelease app/ts/en_GB.ts
+   ```
 
-To use it, run Olive with the following command:
+   This will create a new file alongside your TS file called `app/ts/en_GB.qm`. This is an optimized/compiled version of your TS file that is suitable for running in Olive.
 
-```
-olive-editor -ts <qm-file>
-```
+2. To use it, run Olive with the following command:
 
-Replacing `<qm-file>` with the path to the QM file you generated with `lrelease`.
+   ```
+   olive-editor -ts <qm-file>
+   ```
+
+   Replacing `<qm-file>` with the path to the QM file you generated with `lrelease`.
 
 NOTE: Please don't submit QM files or include them with your pull requests. QM files are generated as part of Olive's compile process so we only need the TS files.
 
@@ -61,22 +63,22 @@ If you've finished your translation, here are the steps to include it with Olive
 
 2. Find the section that looks like this:
 
-```
-set(OLIVE_TS_FILES
-  ts/en_GB.ts
-  PARENT_SCOPE
-)
-```
+   ```
+   set(OLIVE_TS_FILES
+     ts/en_GB.ts
+     PARENT_SCOPE
+   )
+   ```
 
-Add the TS file you generated above the `PARENT_SCOPE` line. For example, if you created a Brazilian Portuguese translation, your changes should look like this:
+3. Add the TS file you generated above the `PARENT_SCOPE` line. For example, if you created a Brazilian Portuguese translation, your changes should look like this:
 
-```
-set(OLIVE_TS_FILES
-  ts/en_GB.ts
-  ts/pt_BR.ts
-  PARENT_SCOPE
-)
-```
+   ```
+   set(OLIVE_TS_FILES
+     ts/en_GB.ts
+     ts/pt_BR.ts
+     PARENT_SCOPE
+   )
+   ```
 
 Now Olive should automatically include your translation available in the preferences setting or detected on startup.
 
@@ -89,4 +91,4 @@ If you created a fork and are planning to create a pull request, you only need t
 
 If you submit any more files than that, we will likely ask you to remove them from the PR.
 
-Alternatively, we will accept TS files submitted through other channels, however this is not preferable since it's harder for us to merge it and harder to credit you for your work. 
+Alternatively, we will accept TS files submitted through other channels, however, this is not preferable since it's harder for us to merge it and harder to credit you for your work.
