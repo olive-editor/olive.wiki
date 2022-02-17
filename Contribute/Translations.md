@@ -54,7 +54,7 @@ If you'd like to test your translation without recompiling Olive, you can do so 
 2. To use it, run Olive with the following command:
 
    ```
-   olive-editor -ts <qm-file>
+   olive-editor --ts <qm-file>
    ```
 
    Replacing `<qm-file>` with the path to the QM file you generated with `lrelease`.
