@@ -36,6 +36,13 @@
 1. Copy everything that came out of 'bt' into a text file or something.
 
 ---
+As you note, after typing `gdb` you have to wait gdb to run to type `exec-file ~/OlivePath`
+
+If you prefer to do it in one line and/or create a script:
+
+`gdb -ex=run --args /path/to/olive.AppImage `
+
+---
 
 **NOTE:** Back-traces look like this
 ```
@@ -56,6 +63,8 @@ Each number is an event of a function that took place within Olive's code.
 
 For example: event #2 means that line 224 in `sliderbase.cpp` was used at that moment
 
+
+
 ---
 
 If you are building olive from git, the application will by default not have debug symbols.
@@ -68,3 +77,5 @@ make
 cd app
 gdb --args olive-editor
 ```
+---
+
