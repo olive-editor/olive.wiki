@@ -4,7 +4,7 @@ This guide is a short introduction for users who want to try out Olive 0.2.x. **
 
 ## File Format
 
-[Download](https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip)
+[Download](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
 
 Olive has been redesigned from the ground up, and so too its' file format.
 
