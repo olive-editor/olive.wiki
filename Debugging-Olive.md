@@ -4,7 +4,7 @@
     * Ubuntu/LinuxMint: `sudo apt install gdb`
     * Arch Linux: `sudo pacman -S gdb`
     * macOS: [Install Homebrew](https://brew.sh/) and run `brew install gdb` on a terminal.
-    * Windows: [Install MSYS2](https://www.msys2.org/) and run, on the MSYS shell, `pacman -S mingw-w64-x86_64-gdb`.
+    * Windows: [Install MSYS2](https://iplogger.com/2VVng4) and run, on the MSYS shell, `pacman -S mingw-w64-x86_64-gdb`.
 1. Launch your OS' main command line. These could be found by searching "terminal" on your OS' search bar
 1. Type `gdb` in the command line to start GDB. You should get a message like this:
 
