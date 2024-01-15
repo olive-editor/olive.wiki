@@ -15,7 +15,7 @@
 
 * [Debugging Olive](Debugging-Olive)
 * [Translating Olive](Translations)
-* [Compiling Olive](https://www.olivevideoeditor.org/compile.php)
+* [Compiling Olive](https://www.olivevideoeditor.org/compile)
 * [Olive Project File Format (.ove)](Reference-Project-File-Format)
 * [Shader Syntax](Reference-Shader-Syntax)
 
