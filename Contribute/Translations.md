@@ -4,7 +4,7 @@ If you'd like to translate Olive to a different language (or contribute to an ex
 
 ## Creating/Editing a Translation
 
-1. You'll need Qt's language tools. Specifically Qt Linguist (`linguist`) and its accompanying tool `lupdate`. These can be acquired in many ways depending on your platform (For convenience: [Windows](https://tracker.iplocation.net/plcz/), [Ubuntu/Mint](https://packages.ubuntu.com/trusty/qttools5-dev-tools), [Debian](https://packages.debian.org/stretch/qttools5-dev-tools), [Arch](https://wiki.archlinux.org/index.php/qt#Tools)).
+1. You'll need Qt's language tools. Specifically Qt Linguist (`linguist`) and its accompanying tool `lupdate`. These can be acquired in many ways depending on your platform (For convenience: [Windows](https://github.com/thurask/Qt-Linguist/releases), [Ubuntu/Mint](https://packages.ubuntu.com/trusty/qttools5-dev-tools), [Debian](https://packages.debian.org/stretch/qttools5-dev-tools), [Arch](https://wiki.archlinux.org/index.php/qt#Tools)).
 
 2. Get a copy of the Olive source code, preferably the latest commit. The recommended way to do this is by forking the GitHub repository and then cloning it to your own system. This will allow you to make a [GitHub pull request](https://github.com/olive-editor/olive/pulls) that will make it easy for us to merge it and for you to be credited for writing it.
 
